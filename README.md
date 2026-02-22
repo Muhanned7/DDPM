@@ -1,0 +1,1 @@
+This is a collab notebook to demonstrate DDPM on mnist.
